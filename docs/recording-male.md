@@ -15,10 +15,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c122d0593e` | İyi akşamlar! | ee-YEE ak-sham-LAR! | good evening |  |
 | `eaf4d67ff0` | İyi | ee-YEE | example in the note for: good evening |  |
 | `7746827edc` | akşamlar | ak-sham-LAR | example in the note for: good evening |  |
-| `0d7471546d` | Benim adım Emre. | be-NEEM a-DUHM EM-reh. | my name is {Emre/Elif} |  |
-| `c93dc86904` | adım Emre. | a-DUHM EM-reh. | part of: my name is {Emre/Elif} |  |
-| `94b6931d19` | Ad | ad | example in the note for: my name is {Emre/Elif} |  |
-| `ae4b94349f` | adım | a-DUHM | example in the note for: my name is {Emre/Elif} |  |
+| `0d7471546d` | Benim adım Emre. | be-NEEM a-DUHM EM-reh. | my name is Emre |  |
+| `c93dc86904` | adım Emre. | a-DUHM EM-reh. | part of: my name is Emre |  |
+| `94b6931d19` | Ad | ad | example in the note for: my name is Emre |  |
+| `ae4b94349f` | adım | a-DUHM | example in the note for: my name is Emre |  |
 | `ad942fcbb9` | Adınız ne? | a-duh-NUHZ neh? | what's your name? (politely) |  |
 | `a02d15de02` | siz | seez | example in the note for: what's your name? (politely) |  |
 | `8e29b4f222` | Adın ne? | a-DUHN neh? | what's your name? (to a friend or a child) |  |
@@ -38,7 +38,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e35c1cf2b8` | Güle güle! | gew-LEH gew-LEH! | example in the note for: goodbye (said by the one who leaves) |  |
 | `fd332d987e` | Görüşürüz! | ger-rew-shew-REWZ! | see you! |  |
 | `b51aba192e` | İyi geceler! | ee-YEE ge-je-LER! | good night |  |
-| `baa072002c` | Günaydın! Benim adım Emre. | gew-nay-DUHN! be-NEEM a-DUHM EM-reh. | conversation: Good morning! My name is {Emre/Elif}. |  |
+| `baa072002c` | Günaydın! Benim adım Emre. | gew-nay-DUHN! be-NEEM a-DUHM EM-reh. | conversation: Good morning! My name is Emre. |  |
 | `f111389899` | Memnun oldum. Benim adım Zeynep. Nasılsınız? | mem-NOON ol-DOOM. be-NEEM a-DUHM ZEY-nep. NA-suhl-suh-nuhz? | conversation: Nice to meet you. I'm Zeynep. How are you? |  |
 | `f150186043` | İyiyim, teşekkür ederim. Ya siz? | ee-YEE-yeem, te-shek-KEWR e-DE-reem. ya seez? | conversation: I'm fine, thank you. And you? |  |
 | `6374d76fe8` | Ben de iyiyim. Görüşürüz! | ben deh ee-YEE-yeem. ger-rew-shew-REWZ! | conversation: I'm fine too. See you! |  |
@@ -591,7 +591,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `b654fd5cdf` | Alo? | a-LO? | hello? (on the phone) |  |
 | `b562dacbca` | Kim arıyor? | keem a-RUH-yor? | who's calling? |  |
-| `bcfa7cd9c6` | Ben Emre. | ben EM-reh. | it's {Emre/Elif} |  |
+| `bcfa7cd9c6` | Ben Emre. | ben EM-reh. | it's Emre |  |
 | `7dfc408540` | Ahmet Bey orada mı? | AH-met bay O-ra-da muh? | is Mr Ahmet there? |  |
 | `ce270c85c9` | Bey | bay | example in the note for: is Mr Ahmet there? |  |
 | `9fd07b283c` | Hanım | ha-NUHM | example in the note for: is Mr Ahmet there? |  |
