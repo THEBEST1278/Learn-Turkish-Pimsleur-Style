@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 812 recorded so far.
+For a man: these are the forms a man says. 0 of 828 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1002,3 +1002,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `750eb1d1f7` | Ahmet’in evi. | AH-me-teen e-VEE. | example for ’: Ahmet's house. |  |
 | `a24c108c7d` | teşekkürler | te-shek-kewr-LER | name of Teşekkürler (letter) |  |
 | `769dc761e3` | Teşekkürler, görüşürüz! | te-shek-kewr-LER, ger-rew-shew-REWZ! | example for Teşekkürler: Thanks, see you! |  |
+
+## Short texts
+
+| File name | Turkish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6785074591` | açık | a-CHUHK | Signs in town: Open |  |
+| `d3cea19ab1` | bugün kapalı | BOO-gewn ka-pa-LUH | Signs in town: Closed today |  |
+| `2cee47acaa` | çıkış | chuh-KUHSH | Signs in town: Exit |  |
+| `d23802200d` | tuvalet | too-va-LET | Signs in town: Toilet |  |
+| `220b7ca917` | eczane | ej-za-NEH | Signs in town: Pharmacy |  |
+| `abffa728d7` | merhaba! özür dilerim, geç kaldım. | MER-ha-ba! er-ZEWR dee-LE-reem, gech kal-DUHM. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `8a1829caac` | çok yağmur yağıyor. | chok yaa-MOOR ya-UH-yor. | A friend who's late: It's raining a lot. |  |
+| `4c27557e2c` | otobüsteyim. | o-to-bews-TE-yeem. | A friend who's late: I'm on the bus. |  |
+| `962f344a5e` | on dakika sonra kafedeyim. | on da-kee-KA SON-ra ka-fe-DE-yeem. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `b1e75cd2b8` | çok acıktım! görüşürüz! | chok a-juhk-TUHM! ger-rew-shew-REWZ! | A friend who's late: I'm very hungry! See you soon! |  |
+| `015b4edf1e` | bir gün Zeynep pazara gitti. | beer gewn ZEY-nep pa-za-RA geet-TEE. | The lost wallet: One day Zeynep went to the market. |  |
+| `7e837313e5` | birden "cüzdanım nerede?" dedi. | beer-DEN "jewz-da-NUHM NE-re-deh?" de-DEE. | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `6074778f4f` | çok endişeliydi. | chok en-dee-she-leey-DEE. | The lost wallet: She was very worried. |  |
+| `76b249dc6c` | bir adam "bu sizin cüzdanınız mı?" dedi. | beer a-DAM "boo see-ZEEN jewz-da-nuh-NUHZ muh?" de-DEE. | The lost wallet: A man said: “Is this your wallet?” |  |
+| `d9a88ccef4` | "evet! teşekkürler!" dedi Zeynep. | "E-vet! te-shek-kewr-LER!" de-DEE ZEY-nep. | The lost wallet: “Yes! Thank you!” said Zeynep. |  |
+| `88738f4268` | sonunda mutluydu. "Allah’a şükür!" | so-noon-DA moot-looy-DOO. "al-LA-ha shew-KEWR!" | The lost wallet: In the end she was happy. “Thank God!” |  |

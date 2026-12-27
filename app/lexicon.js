@@ -831,3 +831,35 @@ return {
   "şükür": L("thanks (to God)", ["thank"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "müziği": { en: "music (as the object)", match: ["music"] },
+  "otobüsteyim": { en: "I'm on the bus", match: ["i'm on the bus"] },
+  "kafedeyim": { en: "I'm at the café", match: ["café"] },
+  "pazara": { en: "to the market", match: ["the market"] },
+  "git": { en: "go!", match: ["go"] },
+  "süt": { en: "milk", match: ["milk"] },
+  "yumurta": { en: "an egg, eggs", match: ["eggs"] },
+  "alma": { en: "don't buy, don't take", match: ["don't buy"] },
+  "şimdi": { en: "now", match: ["now"] },
+  "İzmir’deyim": { en: "I'm in Izmir", match: ["i'm in izmir"] },
+  "müzeye": { en: "to the museum", match: ["the museum"] },
+  "yemekler": { en: "the food, the dishes", match: ["the food"] },
+  "otelde": { en: "at the hotel", match: ["at the hotel"] },
+  "canım": { en: "my dear", match: ["my dear"] },
+  "annen": { en: "your mother", match: ["your"] },
+  "diyor": { en: "(he, she) says", match: ["says"] },
+  "iç": { en: "drink!", match: ["drink"] },
+  "uyu": { en: "sleep!", match: ["sleep"] },
+  "gitme": { en: "don't go", match: ["don't go"] },
+  "senin": { en: "your, of you", match: ["you"] },
+  "ediyorum": { en: "I do (dua ediyorum: I'm praying)", match: [] },
+  "gitti": { en: "(he, she) went", match: ["went"] },
+  "dedi": { en: "(he, she) said", match: ["said"] },
+  "endişeliydi": { en: "(he, she) was worried", match: ["was", "worried"] },
+  "adam": { en: "a man", match: ["a man"] },
+  "sizin": { en: "your (politely)", match: ["your"] },
+  "cüzdanınız": { en: "your wallet (politely)", match: ["your wallet"] },
+  "mutluydu": { en: "(he, she) was happy", match: ["was happy"] },
+});

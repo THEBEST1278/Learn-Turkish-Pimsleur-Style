@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 811 recorded so far.
+For a woman: these are the forms a woman says. 0 of 843 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1001,3 +1001,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `750eb1d1f7` | Ahmet’in evi. | AH-me-teen e-VEE. | example for ’: Ahmet's house. |  |
 | `a24c108c7d` | teşekkürler | te-shek-kewr-LER | name of Teşekkürler (letter) |  |
 | `769dc761e3` | Teşekkürler, görüşürüz! | te-shek-kewr-LER, ger-rew-shew-REWZ! | example for Teşekkürler: Thanks, see you! |  |
+
+## Short texts
+
+| File name | Turkish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6785074591` | açık | a-CHUHK | Signs in town: Open |  |
+| `d3cea19ab1` | bugün kapalı | BOO-gewn ka-pa-LUH | Signs in town: Closed today |  |
+| `2cee47acaa` | çıkış | chuh-KUHSH | Signs in town: Exit |  |
+| `d23802200d` | tuvalet | too-va-LET | Signs in town: Toilet |  |
+| `220b7ca917` | eczane | ej-za-NEH | Signs in town: Pharmacy |  |
+| `85db900fd4` | merhaba! benim adım Elif. | MER-ha-ba! be-NEEM a-DUHM e-LEEF. | Elif introduces herself: Hello! My name is Elif. |  |
+| `f5e69d7fb6` | otuz yaşındayım ve öğretmenim. | o-TOOZ ya-shuhn-DA-yuhm veh er-ret-ME-neem. | Elif introduces herself: I'm thirty, and I'm a teacher. |  |
+| `a07b61302c` | evliyim ve iki çocuğum var. | ev-LEE-yeem veh ee-KEE cho-joo-OOM var. | Elif introduces herself: I'm married and I have two children. |  |
+| `6b3690fe16` | müziği severim. | mew-zee-YEE se-VE-reem. | Elif introduces herself: I like music. |  |
+| `92b21532d5` | lütfen pazara git. | LEWT-fen pa-za-RA geet. | A shopping list: Please go to the market. |  |
+| `4484769c29` | ekmek, süt ve yumurta lazım. | ek-MEK, sewt veh yoo-moor-TA la-ZUHM. | A shopping list: We need bread, milk and eggs. |  |
+| `df0897056f` | bir kilo da domates. | beer kee-LO da do-ma-TES. | A shopping list: And a kilo of tomatoes. |  |
+| `d014894971` | balık alma, çok pahalı. | ba-LUHK al-MA, chok pa-ha-LUH. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c67f183794` | teşekkürler! akşam görüşürüz. | te-shek-kewr-LER! ak-SHAM ger-rew-shew-REWZ. | A shopping list: Thank you! See you this evening. |  |
+| `9a21a3039c` | merhaba! şimdi İzmir’deyim. | MER-ha-ba! SHEEM-dee EEZ-meer-de-yeem. | A message from Izmir: Hi! I'm in Izmir now. |  |
+| `29fc7315bc` | buraya ilk defa geliyorum, çok güzel. | BOO-ra-ya eelk de-FA ge-LEE-yo-room, chok gew-ZEL. | A message from Izmir: This is my first time here, and it's very beautiful. |  |
+| `2d0ffbb009` | dün müzeye gittim. | dewn mew-ze-YEH geet-TEEM. | A message from Izmir: Yesterday I went to the museum. |  |
+| `e202699a61` | yemekler çok lezzetli ve ucuz. | ye-mek-LER chok lez-zet-LEE veh oo-JOOZ. | A message from Izmir: The food is very good, and it's cheap. |  |
+| `5998793666` | yarın yağmur yağacak, o yüzden otelde kalacağım. | YA-ruhn yaa-MOOR ya-a-JAK, o yewz-DEN o-tel-DEH ka-la-ja-UHM. | A message from Izmir: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `6e16e4e8aa` | seni özledim! | se-NEE erz-le-DEEM! | A message from Izmir: I miss you! |  |
+| `b496f09688` | merhaba canım! bugün nasılsın? | MER-ha-ba ja-NUHM! BOO-gewn NA-suhl-suhn? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b5eac263a5` | annen ateşin var diyor. | an-NEN a-te-SHEEN var DEE-yor. | A message from Grandma: Your mum says you have a fever. |  |
+| `ffa6c4796d` | çay iç ve çok uyu. | chay eech veh chok oo-YOO. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `17f0095cb8` | yarın işe gitme. | YA-ruhn ee-SHEH GEET-meh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `b832c99ff8` | senin için dua ediyorum. | se-NEEN ee-CHEEN doo-A e-DEE-yo-room. | A message from Grandma: I'm praying for you. |  |
+| `2daa25ac5c` | geçmiş olsun! Allah’a emanet ol! | gech-MEESH OL-soon! al-LA-ha e-ma-NET ol! | A message from Grandma: Get well soon. God bless you! |  |
+| `015b4edf1e` | bir gün Zeynep pazara gitti. | beer gewn ZEY-nep pa-za-RA geet-TEE. | The lost wallet: One day Zeynep went to the market. |  |
+| `7e837313e5` | birden "cüzdanım nerede?" dedi. | beer-DEN "jewz-da-NUHM NE-re-deh?" de-DEE. | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `6074778f4f` | çok endişeliydi. | chok en-dee-she-leey-DEE. | The lost wallet: She was very worried. |  |
+| `76b249dc6c` | bir adam "bu sizin cüzdanınız mı?" dedi. | beer a-DAM "boo see-ZEEN jewz-da-nuh-NUHZ muh?" de-DEE. | The lost wallet: A man said: “Is this your wallet?” |  |
+| `d9a88ccef4` | "evet! teşekkürler!" dedi Zeynep. | "E-vet! te-shek-kewr-LER!" de-DEE ZEY-nep. | The lost wallet: “Yes! Thank you!” said Zeynep. |  |
+| `88738f4268` | sonunda mutluydu. "Allah’a şükür!" | so-noon-DA moot-looy-DOO. "al-LA-ha shew-KEWR!" | The lost wallet: In the end she was happy. “Thank God!” |  |
